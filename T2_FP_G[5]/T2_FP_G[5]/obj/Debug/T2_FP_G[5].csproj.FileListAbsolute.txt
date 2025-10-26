@@ -1,0 +1,15 @@
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\bin\Debug\T2_FP_G[5].exe.config
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\bin\Debug\T2_FP_G[5].exe
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\bin\Debug\T2_FP_G[5].pdb
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].csproj.AssemblyReference.cache
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Form1.resources
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Properties.Resources.resources
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].csproj.GenerateResource.cache
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].csproj.CoreCompileInputs.cache
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].exe
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].pdb
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G[5].exe.config
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Formularios.FormRegistrarProducto.resources
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Formularios.FormBuscarProducto.resources
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Formularios.FormOrdenarProductos.resources
+C:\Users\frosa\OneDrive\Documentos\Astral\T2\T2_FP_G[5]\T2_FP_G[5]\obj\Debug\T2_FP_G_5_.Formularios.FormCalcularStock.resources
